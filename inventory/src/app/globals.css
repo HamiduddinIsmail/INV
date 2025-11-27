@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --background: 213 40% 96%;
+  --foreground: 222 47% 10%;
+  --muted: 214 32% 91%;
+  --card: 0 0% 100%;
+  --border: 210 28% 88%;
+  --primary: 188 74% 35%;
+  --ring: 189 80% 45%;
+}
+
+body {
+  min-height: 100vh;
+  background-image: radial-gradient(circle at top, rgba(59, 130, 246, 0.14), transparent 45%),
+    radial-gradient(circle at 20% 20%, rgba(16, 185, 129, 0.18), transparent 40%),
+    linear-gradient(180deg, #f8fafc 0%, #eef2ff 100%);
+  color: hsl(var(--foreground));
+  font-family: var(--font-geist-sans), system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: hsl(var(--foreground));
+  font-family: var(--font-geist-sans), system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  letter-spacing: -0.01em;
+}
+
+a {
+  color: hsl(var(--ring));
+  text-decoration: none;
+}
+
+select {
+  height: 44px;
+  width: 100%;
+  border-radius: 1.25rem;
+  border: 1px solid hsla(var(--border) / 0.8);
+  background: rgba(255, 255, 255, 0.95);
+  padding: 0 1rem;
+  font-size: 0.95rem;
+  color: #0f172a;
+  box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.08);
+  appearance: none;
+  background-image: linear-gradient(45deg, transparent 50%, #0f172a 50%),
+    linear-gradient(135deg, #0f172a 50%, transparent 50%);
+  background-position: calc(100% - 18px) calc(50% + 2px), calc(100% - 12px) calc(50% + 2px);
+  background-size: 6px 6px, 6px 6px;
+  background-repeat: no-repeat;
+}
+
+select:focus {
+  outline: none;
+  border-color: rgba(14, 165, 233, 0.7);
+  box-shadow: 0 0 0 2px rgba(14, 165, 233, 0.2);
+}
